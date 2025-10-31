@@ -1,0 +1,355 @@
+
+page{
+	background: #f5f5f5;
+}
+.latest{
+	width: 100%;
+}
+.latest .list{
+	width: 100%;
+}
+.latest .lis{
+	width: 100%;
+	padding: 32rpx 4%;
+	box-sizing: border-box;
+	margin-bottom: 32rpx;
+	background: #fff;
+}
+.latest .lis .userinfo{
+	width: 100%;
+	height: 48rpx;
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	position: relative;
+}
+.latest .lis .userinfo .avatar{
+	width: 48rpx;
+	height: 48rpx;
+	background: #ccc;
+	border-radius: 48rpx;
+	margin-right: 16rpx;
+}
+.latest .lis .userinfo .ts{
+	height: 48rpx;
+	line-height: 48rpx;
+	font-size: 32rpx;
+	font-weight: bold;
+	color: #333;
+}
+.latest .lis .userinfo .time{
+	height: 48rpx;
+	line-height: 48rpx;
+	font-size: 24rpx;
+	color: #999;
+	position: absolute;
+	top: 0;
+	right: 0;
+}
+.latest .lis .text{
+	width: 100%;
+	margin-top: 24rpx;
+	font-size: 28rpx;
+	line-height: 48rpx;
+	color: #333;
+}
+.imglist{
+	width: 100%;
+	margin-top: 24rpx;
+	display: flex;
+	justify-content: flex-start;
+}
+.imglist .imglis{
+	width: 160rpx;
+	height: 160rpx;
+	border-radius: 8rpx;
+	background: #ccc;
+	margin-right: 16.66rpx;
+	flex-shrink: 0;
+}
+.imglist .imglis:last-child{
+	margin-right: 0;
+}
+.lisdata{
+	width: 100%;
+	margin-top: 24rpx;
+	display: flex;
+	justify-content: space-between;
+	height: 40rpx;
+}
+.lisdata .left{
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 24rpx;
+	color: #999;
+}
+.lisdata  .right{
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+.lisdata  .right .rrlis{
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	margin-left: 24rpx;
+}
+.lisdata  .right .rrlis .icon{
+	width: 32rpx;
+	height: 32rpx;
+}
+.lisdata  .right .rrlis:nth-child(1) .icon{
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAALRSURBVEiJ7Za/cttGEIe/PUakOuMNgjeIKLwA1TkdS3cGZwgMSqtzR7tzR6uTQMyQfgIrpSsxPSGzTDr6DehSGM6tCx5kiP8sypyk8a8Bhrvcb+9wt7vwS/+R5EcOcRy3gT8ArLVfRWQ8GAymVZ8kSfzFYtE2xjyz1n4FpovFYjoajeZ7g+M47gGvAG+D+boois7x8bGnqj1VDTf4zIH3RVFcbEpgDRyGoVev12+AEwBVHYvI1AXygNA9Z+4vPoCIjFR1BniqeiIiLWefFkVxtgr/bRVcr9eHDjozxpxdXl7OqvYkSS6stR/LxLb5dbvdljFmCJw0Go0+0Nm6Yud8A8yNMc3VYFXFcdwHSNP0fJtPkiS+tfYzy13oDAaDUWmrVR2DIBiKiA+8u7q6+mtbQIA8zz/lef5pl89kMpk3m807EXkOeLe3tx9KmylfwjD03HeZF0VxsSvgPsqy7D2AiLTCMLw/qPfger3eAlDVndfgKVLVcZXxAKyqHoAxZnZIaDWmtdZfA4vI7y6Bg4PLmMaYZ2tgVf3iXk84sNyBrTK+g4GyDB4crKpt95ytgV39nQF+FEXhoaCu1nvANMuy8RrYZfQWQER6SZL4Pwt116fvYj+4og/ArrLMAN9a2/9Z8NHR0UfAV9VxtWqtgQGMMWcsG0LbdagnKY7jflmQarVaZ9VeW/1hMpnMgyD4F3gBtIIgIM/zv/eE9oDXANbaP9M0na76rIEB8jz/5/T09IuItPeFO+gbAFXtZFl2vclv5wQSRVEoIkNY9tu7u7vzbeU0DEOv0Wj0y6FgtRvtBXYraANDXPPf0qN9a+0Ny6FgDnTSNN240lJrh2tVaZpeG2OafD/tn6v3PIqi0PVc3yXW/BEUHrHiUm4kGgJtWG49QLm1IjISkbe7hocngUt1u91XxpgelSHQWnte9t3Ham8w3H/TlwDGmA+PXeUv/S/6BhaxTyM/12DNAAAAAElFTkSuQmCC) no-repeat;
+	background-size: 100% 100%;
+}
+.lisdata  .right .rrlis:nth-child(2) .icon{
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAEfSURBVEiJ7ZbLbcJAEIa/2UScXYLTAZIbCJ1sJD84poPgLowvbAcpAaUAasAlcLa0Sw54pY1FBEQOUaT9b/P6P2kuMxB1J0kYlGX5BmggnZjTAaZt29onHkbQFZBMDGXwfM6yjN1u9wHwGBQ1gFLqqWmabkrqcrlMnXP7gVEDqKCeAkwNHXmmPqfOdt5BERzBERzBEfy/wB2cTtjUkMCz87nwHhtg5Zzbl2V5bv4AmL7va2PMYWxsrd2IyJwzj4RzLmQAP3t9OqXUwt/YoijmIvJ+aYbR6yPf937VCNAppRbW2kREtkAiIkZE6msfiavBAFrrZDabbYE5p9Xjoev1+uUWr5vAXlVVbY7Hox7CVbjCX1ee569FUeiLjVF/rU/sMl6yywgPJAAAAABJRU5ErkJggg==) no-repeat;
+	background-size: 100% 100%;
+}
+.lisdata  .right .rrlis.active:nth-child(1) .icon{
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAKHSURBVEiJ7ZWxb9NAGMXfOW0RJQX3L8A7A6mQmJORBdoRIdF6ZEtZUMWQFARUalHSlYXyF7QbY7MhplpCzLh/QVIETXF832NoHGLfuUmBwNI3RPJ3d/697975AlzoH0mNmvDx5fdFKOemAOhpfaQVWpWnxWB4zm697aE3vQiqazF5FJPByUkc+M35zrnBB5vdmohUNZWrCYgQmoAmIMSeI5F/ArjCmZoIVwZjAmgSQnRIpxlF0bbNgAE+aNB14u6+EKU+BBYwNBEKAS30JF2HFkDIpBZIL65k4U4WPCPdtwBKeTsxJA+EN1xg+ieplVCYbmQXp8CfNrtlAovJNthyULkP/UeVHlAAqLjy5vHXlVzwVAE18JdfwlSqRppjZsenBpRatoIPGnQBlKHGOOqJVHpmXsd9B+VGte0a4Fl9XE4s2jq1ipbHnI4BYBaFsgEWRTex+LczHsihZ4Adp3A9sTiJjAHCgXPNAIvow8TiRDKGQiw8NMEOgsTipDIGdGiAb6wWAwDhxDJWCB4151sGGACEen1SGZPcPsMz8Pn18Rct8DL3su2uRv+uxoi7GkK0/K25yjDHuKujSFUI5P6d5bef0zHRQRz72aUGeGHtcihC37od2doYGRNY8pvz4UgwACw8ubInWvw/zZik72/NtWwMKxgAbq0Vd0TE2KKUzviOqeg/3Ly6k7c0FwwAt9eKOxQuKdKeuSVjEqESWXqwkQ8d+BulD6+6nojsaqI0OLm2Uy0If0ivcn/DzPS3wACwX2+7halLNU1Ws5+YnEKb914UV8d939jggYFn36oCVdOE2++4o4n1u8+LzfO859xgAHhfb3tTamZZAAijd3fqo7f2Qv9NPwHBfqQidUtKRQAAAABJRU5ErkJggg==) no-repeat;
+	background-size: 100% 100%;
+}
+.lisdata  .right .rrlis.active:nth-child(1) .tt{
+	color: #9566FF;
+	font-weight: bold;
+}
+.lisdata  .right .rrlis .tt{
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 24rpx;
+	margin-left: 8rpx;
+	color: #666;
+}
+.comment{
+	width: 100%;
+	padding: 0 24rpx;
+	box-sizing: border-box;
+	background: #f5f5f5;
+	border-radius: 8rpx;
+	margin-top: 24rpx;
+}
+.comment .colis{
+	width: 100%;
+	height: 80rpx;
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+}
+.comment .colis .avatar{
+	width: 40rpx;
+	height: 40rpx;
+	background: #ccc;
+	border-radius: 40rpx;
+	margin-right: 16rpx;
+	flex-shrink: 0;
+}
+.comment .colis  .name{
+	height: 80rpx;
+	line-height: 80rpx;
+	font-size: 28rpx;
+	font-weight: bold;
+	color: #333;
+	overflow: hidden;
+	flex-shrink: 0;
+}
+.comment .colis  .tt{
+	height: 80rpx;
+	line-height: 80rpx;
+	font-size: 24rpx;
+	color: #999;
+	margin-left: 16rpx;
+	overflow: hidden;
+}
+.commentslist{
+	width: 100%;
+	padding: 24rpx 4%;
+	box-sizing: border-box;
+	background: #fff;
+}
+.commentslist .title{
+	width: 100%;
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 28rpx;
+	font-weight: bold;
+	color: #333;
+}
+.commentslist .list{
+	width: 100%;
+}
+.commentslist .lis{
+	width: 100%;
+	padding: 32rpx 0;
+	border-bottom: 2rpx #f5f5f5 solid;
+}
+.commentslist .lis .commentsuserinfo{
+	width: 100%;
+	height: 48rpx;
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	position: relative;
+}
+.commentslist .lis .commentsuserinfo .avatar{
+	width: 48rpx;
+	height: 48rpx;
+	background: #ccc;
+	border-radius: 48rpx;
+	margin-right: 16rpx;
+}
+.commentslist .lis .commentsuserinfo .name{
+	height: 48rpx;
+	line-height: 48rpx;
+	font-size: 32rpx;
+	font-weight: bold;
+	color: #333;
+}
+.commentslist .lis .commentsuserinfo .link{
+	height: 48rpx;
+	line-height: 48rpx;
+	font-size: 24rpx;
+	color: #999;
+	position: absolute;
+	top: 0;
+	right: 0;
+	display: flex;
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+.commentslist .lis .commentsuserinfo .link .icon{
+	width: 32rpx;
+	height: 32rpx;
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAALRSURBVEiJ7Za/cttGEIe/PUakOuMNgjeIKLwA1TkdS3cGZwgMSqtzR7tzR6uTQMyQfgIrpSsxPSGzTDr6DehSGM6tCx5kiP8sypyk8a8Bhrvcb+9wt7vwS/+R5EcOcRy3gT8ArLVfRWQ8GAymVZ8kSfzFYtE2xjyz1n4FpovFYjoajeZ7g+M47gGvAG+D+boois7x8bGnqj1VDTf4zIH3RVFcbEpgDRyGoVev12+AEwBVHYvI1AXygNA9Z+4vPoCIjFR1BniqeiIiLWefFkVxtgr/bRVcr9eHDjozxpxdXl7OqvYkSS6stR/LxLb5dbvdljFmCJw0Go0+0Nm6Yud8A8yNMc3VYFXFcdwHSNP0fJtPkiS+tfYzy13oDAaDUWmrVR2DIBiKiA+8u7q6+mtbQIA8zz/lef5pl89kMpk3m807EXkOeLe3tx9KmylfwjD03HeZF0VxsSvgPsqy7D2AiLTCMLw/qPfger3eAlDVndfgKVLVcZXxAKyqHoAxZnZIaDWmtdZfA4vI7y6Bg4PLmMaYZ2tgVf3iXk84sNyBrTK+g4GyDB4crKpt95ytgV39nQF+FEXhoaCu1nvANMuy8RrYZfQWQER6SZL4Pwt116fvYj+4og/ArrLMAN9a2/9Z8NHR0UfAV9VxtWqtgQGMMWcsG0LbdagnKY7jflmQarVaZ9VeW/1hMpnMgyD4F3gBtIIgIM/zv/eE9oDXANbaP9M0na76rIEB8jz/5/T09IuItPeFO+gbAFXtZFl2vclv5wQSRVEoIkNY9tu7u7vzbeU0DEOv0Wj0y6FgtRvtBXYraANDXPPf0qN9a+0Ny6FgDnTSNN240lJrh2tVaZpeG2OafD/tn6v3PIqi0PVc3yXW/BEUHrHiUm4kGgJtWG49QLm1IjISkbe7hocngUt1u91XxpgelSHQWnte9t3Ham8w3H/TlwDGmA+PXeUv/S/6BhaxTyM/12DNAAAAAElFTkSuQmCC) no-repeat;
+	background-size: 100% 100%;
+}
+.commentslist .lis .commentsuserinfo .link .tt{
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 24rpx;
+	margin-left: 8rpx;
+	color: #666;
+}
+.commentslist .lis .commentsuserinfo .link.active .icon{
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAKHSURBVEiJ7ZWxb9NAGMXfOW0RJQX3L8A7A6mQmJORBdoRIdF6ZEtZUMWQFARUalHSlYXyF7QbY7MhplpCzLh/QVIETXF832NoHGLfuUmBwNI3RPJ3d/697975AlzoH0mNmvDx5fdFKOemAOhpfaQVWpWnxWB4zm697aE3vQiqazF5FJPByUkc+M35zrnBB5vdmohUNZWrCYgQmoAmIMSeI5F/ArjCmZoIVwZjAmgSQnRIpxlF0bbNgAE+aNB14u6+EKU+BBYwNBEKAS30JF2HFkDIpBZIL65k4U4WPCPdtwBKeTsxJA+EN1xg+ieplVCYbmQXp8CfNrtlAovJNthyULkP/UeVHlAAqLjy5vHXlVzwVAE18JdfwlSqRppjZsenBpRatoIPGnQBlKHGOOqJVHpmXsd9B+VGte0a4Fl9XE4s2jq1ipbHnI4BYBaFsgEWRTex+LczHsihZ4Adp3A9sTiJjAHCgXPNAIvow8TiRDKGQiw8NMEOgsTipDIGdGiAb6wWAwDhxDJWCB4151sGGACEen1SGZPcPsMz8Pn18Rct8DL3su2uRv+uxoi7GkK0/K25yjDHuKujSFUI5P6d5bef0zHRQRz72aUGeGHtcihC37od2doYGRNY8pvz4UgwACw8ubInWvw/zZik72/NtWwMKxgAbq0Vd0TE2KKUzviOqeg/3Ly6k7c0FwwAt9eKOxQuKdKeuSVjEqESWXqwkQ8d+BulD6+6nojsaqI0OLm2Uy0If0ivcn/DzPS3wACwX2+7halLNU1Ws5+YnEKb914UV8d939jggYFn36oCVdOE2++4o4n1u8+LzfO859xgAHhfb3tTamZZAAijd3fqo7f2Qv9NPwHBfqQidUtKRQAAAABJRU5ErkJggg==) no-repeat;
+	background-size: 100% 100%;
+}
+.commentslist .lis .commentsuserinfo .link.active .tt{
+	color: #9566FF;
+	font-weight: bold;
+}
+.commentsusertext{
+	width: 100%;
+	padding-left: 64rpx;
+	box-sizing: border-box;
+	margin-top: 16rpx;
+}
+.commentsusertext .text{
+	line-height: 48rpx;
+	font-size: 28rpx;
+	color: #333;
+}
+.commentsusertext .time{
+	width: 100%;
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 24rpx;
+	color: #999;
+	margin-top: 16rpx;
+}
+.comentfooter{
+	width: 100%;
+	padding: 32rpx 4% 64rpx;
+	box-sizing: border-box;
+	background: #fff;
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	display: flex;
+	justify-content: space-between;
+}
+.comentfooter input{
+	width: 100%;
+	height: 80rpx;
+	font-size: 28rpx;
+	padding-left: 24rpx;
+	box-sizing: border-box;
+	border-radius: 8rpx;
+	background: #f5f5f5;
+}
+.comentfooter .link{
+	flex-shrink: 0;
+	margin-left: 32rpx;
+	height: 80rpx;
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+.comentfooter .link .icon{
+	width: 40rpx;
+	height: 40rpx;
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAALRSURBVEiJ7Za/cttGEIe/PUakOuMNgjeIKLwA1TkdS3cGZwgMSqtzR7tzR6uTQMyQfgIrpSsxPSGzTDr6DehSGM6tCx5kiP8sypyk8a8Bhrvcb+9wt7vwS/+R5EcOcRy3gT8ArLVfRWQ8GAymVZ8kSfzFYtE2xjyz1n4FpovFYjoajeZ7g+M47gGvAG+D+boois7x8bGnqj1VDTf4zIH3RVFcbEpgDRyGoVev12+AEwBVHYvI1AXygNA9Z+4vPoCIjFR1BniqeiIiLWefFkVxtgr/bRVcr9eHDjozxpxdXl7OqvYkSS6stR/LxLb5dbvdljFmCJw0Go0+0Nm6Yud8A8yNMc3VYFXFcdwHSNP0fJtPkiS+tfYzy13oDAaDUWmrVR2DIBiKiA+8u7q6+mtbQIA8zz/lef5pl89kMpk3m807EXkOeLe3tx9KmylfwjD03HeZF0VxsSvgPsqy7D2AiLTCMLw/qPfger3eAlDVndfgKVLVcZXxAKyqHoAxZnZIaDWmtdZfA4vI7y6Bg4PLmMaYZ2tgVf3iXk84sNyBrTK+g4GyDB4crKpt95ytgV39nQF+FEXhoaCu1nvANMuy8RrYZfQWQER6SZL4Pwt116fvYj+4og/ArrLMAN9a2/9Z8NHR0UfAV9VxtWqtgQGMMWcsG0LbdagnKY7jflmQarVaZ9VeW/1hMpnMgyD4F3gBtIIgIM/zv/eE9oDXANbaP9M0na76rIEB8jz/5/T09IuItPeFO+gbAFXtZFl2vclv5wQSRVEoIkNY9tu7u7vzbeU0DEOv0Wj0y6FgtRvtBXYraANDXPPf0qN9a+0Ny6FgDnTSNN240lJrh2tVaZpeG2OafD/tn6v3PIqi0PVc3yXW/BEUHrHiUm4kGgJtWG49QLm1IjISkbe7hocngUt1u91XxpgelSHQWnte9t3Ham8w3H/TlwDGmA+PXeUv/S/6BhaxTyM/12DNAAAAAElFTkSuQmCC) no-repeat;
+	background-size: 100% 100%;
+}
+.comentfooter .link  .tt{
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 28rpx;
+	margin-left: 8rpx;
+	color: #666;
+}
+.comentfooter .link.active .icon{
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAKHSURBVEiJ7ZWxb9NAGMXfOW0RJQX3L8A7A6mQmJORBdoRIdF6ZEtZUMWQFARUalHSlYXyF7QbY7MhplpCzLh/QVIETXF832NoHGLfuUmBwNI3RPJ3d/697975AlzoH0mNmvDx5fdFKOemAOhpfaQVWpWnxWB4zm697aE3vQiqazF5FJPByUkc+M35zrnBB5vdmohUNZWrCYgQmoAmIMSeI5F/ArjCmZoIVwZjAmgSQnRIpxlF0bbNgAE+aNB14u6+EKU+BBYwNBEKAS30JF2HFkDIpBZIL65k4U4WPCPdtwBKeTsxJA+EN1xg+ieplVCYbmQXp8CfNrtlAovJNthyULkP/UeVHlAAqLjy5vHXlVzwVAE18JdfwlSqRppjZsenBpRatoIPGnQBlKHGOOqJVHpmXsd9B+VGte0a4Fl9XE4s2jq1ipbHnI4BYBaFsgEWRTex+LczHsihZ4Adp3A9sTiJjAHCgXPNAIvow8TiRDKGQiw8NMEOgsTipDIGdGiAb6wWAwDhxDJWCB4151sGGACEen1SGZPcPsMz8Pn18Rct8DL3su2uRv+uxoi7GkK0/K25yjDHuKujSFUI5P6d5bef0zHRQRz72aUGeGHtcihC37od2doYGRNY8pvz4UgwACw8ubInWvw/zZik72/NtWwMKxgAbq0Vd0TE2KKUzviOqeg/3Ly6k7c0FwwAt9eKOxQuKdKeuSVjEqESWXqwkQ8d+BulD6+6nojsaqI0OLm2Uy0If0ivcn/DzPS3wACwX2+7halLNU1Ws5+YnEKb914UV8d939jggYFn36oCVdOE2++4o4n1u8+LzfO859xgAHhfb3tTamZZAAijd3fqo7f2Qv9NPwHBfqQidUtKRQAAAABJRU5ErkJggg==) no-repeat;
+	background-size: 100% 100%;
+}
+.comentfooter .link.active .tt{
+	color: #9566FF;
+	font-weight: bold;
+}
+.commentpopupmusk{
+	width: 100%;
+	height: 100vh;
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	z-index: 128;
+	background: rgba(0, 0, 0, 0.5);
+}
+.commentpopupcenter{
+	width: 100%;
+	padding: 32rpx 4% 64rpx;
+	box-sizing: border-box;
+	background: #fff;
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	z-index: 138;
+}
+.commentpopupcenter textarea{
+	width: 100%;
+	line-height: 48rpx;
+	font-size: 28rpx;
+	color: #333;
+	max-height: 180rpx;
+	background: #f5f5f5;
+	border-radius: 16rpx;
+	padding: 16rpx;
+	box-sizing: border-box;
+}
+.commentpopupcenter .pos{
+	width: 100%;
+	margin-top: 32rpx;
+	display: flex;
+	justify-content: flex-end;
+}
+.commentpopupcenter .pos .btn{
+	height: 64rpx;
+	line-height: 64rpx;
+	font-size: 28rpx;
+	padding: 0 48rpx;
+	border-radius: 8rpx;
+	color: #fff;
+	background: linear-gradient(90deg, #DA8FF7 0%, #9971F3 100%);
+}
+

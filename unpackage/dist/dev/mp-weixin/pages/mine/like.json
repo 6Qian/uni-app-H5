@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "喜欢",
+  "navigationStyle": "default",
+  "usingComponents": {
+    "dynamic-items": "/components/dynamic-items/dynamic-items"
+  }
+}

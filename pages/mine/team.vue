@@ -114,6 +114,11 @@
 			this.init();
 			this.getList();
 		},
+		onShow() {
+			this.init();
+			this.getList();
+			console.log(this.modelsp,'this.modelsp')
+		},
 		methods: {
 			init(){
 				this.app.ajax({

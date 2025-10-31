@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "浏览记录",
+  "usingComponents": {
+    "article-item": "/components/article-item/article-item",
+    "dynamic-item": "/components/dynamic-item/dynamic-item"
+  }
+}

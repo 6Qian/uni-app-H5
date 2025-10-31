@@ -1,0 +1,99 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/public/login",
+    "pages/public/smslogin",
+    "pages/public/reg",
+    "pages/public/retrieve",
+    "pages/home/rankings",
+    "pages/home/report",
+    "pages/task/index",
+    "pages/task/project_detail",
+    "pages/task/task_detail",
+    "pages/task/taskreleaselog",
+    "pages/task/task_release",
+    "pages/task/creation",
+    "pages/task/project_release",
+    "pages/discover/index",
+    "pages/discover/userinfo",
+    "pages/discover/detail",
+    "pages/discover/release",
+    "pages/mine/index",
+    "pages/mine/edituser",
+    "pages/mine/msg",
+    "pages/mine/friends",
+    "pages/mine/vip",
+    "pages/mine/wallet",
+    "pages/mine/walleto",
+    "pages/mine/giveaway",
+    "pages/mine/walletlog",
+    "pages/mine/order",
+    "pages/mine/orderdetail",
+    "pages/mine/team",
+    "pages/mine/poster",
+    "pages/mine/help",
+    "pages/mine/like",
+    "pages/mine/dynamic",
+    "pages/mine/browselog",
+    "pages/mine/certification",
+    "pages/mine/feedback",
+    "pages/mine/feedbackdetail",
+    "pages/mine/submitfeedback",
+    "pages/mine/set",
+    "pages/mine/thirdparty",
+    "pages/mine/blacklist",
+    "pages/mine/logout",
+    "pages/mine/tasklog",
+    "pages/task/review",
+    "pages/task/review_details",
+    "pages/webview/yhxy",
+    "pages/webview/ysxy",
+    "pages/webview/index",
+    "pages/public/pay",
+    "pages/miner/index",
+    "pages/miner/log",
+    "pages/mine/withdraw"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "盖乐世社区",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#FFFFFF",
+    "navigationStyle": "custom"
+  },
+  "tabBar": {
+    "color": "#cccccc",
+    "selectedColor": "#8C66ED",
+    "spacing": "2",
+    "backgroundColor": "#FFF",
+    "borderStyle": "#eeeeee",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "iconPath": "static/qq2.png",
+        "selectedIconPath": "static/qq1.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/task/index",
+        "iconPath": "static/qq4.png",
+        "selectedIconPath": "static/qq3.png",
+        "text": "项目"
+      },
+      {
+        "pagePath": "pages/discover/index",
+        "iconPath": "static/qq6.png",
+        "selectedIconPath": "static/qq5.png",
+        "text": "发现"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "iconPath": "static/qq8.png",
+        "selectedIconPath": "static/qq7.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

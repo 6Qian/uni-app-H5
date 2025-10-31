@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "项目详情",
+  "navigationStyle": "default",
+  "usingComponents": {
+    "article-item": "/components/article-item/article-item"
+  }
+}

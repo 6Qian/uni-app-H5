@@ -1,0 +1,114 @@
+
+page{
+}
+.tables{
+	z-index: 188;
+}
+.imglis{
+	background: transparent !important;
+}
+.imglis image{
+	width: 100%;
+	height: 100%;
+}
+.avatar{
+	background: transparent !important;
+	border-radius: 300rpx !important;
+}
+.avatar image{
+	width: 100%;
+	height: 100%;
+	border-radius: 300rpx ;
+}
+.status-bars {
+	width: 100%;
+	height: 88rpx;
+	padding-top: 25px;
+	box-sizing: content-box;
+}
+.headers {
+	width: 100%;
+	height: 96rpx;
+}
+.header {
+	width: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	height: 96rpx;
+	padding-top: 25px;
+	z-index: 999;
+	box-sizing: content-box;
+	background: transparent;
+}
+.headerws {
+	width: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	height: 96rpx;
+	padding-top: 25px;
+	z-index: 999;
+	box-sizing: content-box;
+	background: #fff;
+}
+.header .return {
+	width: 40rpx;
+	height: 40rpx;
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAAXNSR0IB2cksfwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAFFQTFRFAAAA////////////////////////////////////////////////////////////////////////////////////////////////////////CDfnXgAAABt0Uk5TAAyf36PD/3/7MPM87+cov4/H6+MY1x8Uc2gIRRRmgQAAAN1JREFUeJzt1ckOgjAUhWEuqZpoUowS3//pnOJCnAgJWivVTXtPexu3dMEC/o8wtVCROWgEfwOy42nkgJQ9TJ0YDH3Rv6TA9SW1QuB6RXdvd2YPAeoRgD0AuOdBpGeB66eG6zng+hld+KvN7EOQ6AOQ6n1Auo33Plg+Er0PSmU3i7NhWw5odbNb02Ph37Q2XVwEjzUlwhenJ9eYYD6NmpqI4D4+JypzkoKo4CdQRIApigVaBKCAywwSeCGrm8+xio5S8Jsa84MUfMVqLwZOrHdyMPxQNtsMwJ1jBILxBiniRjEix4yEAAAAAElFTkSuQmCC) no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	bottom: 24rpx;
+	left: 4%;
+	z-index: 999;
+}
+.header .text {
+	width: 100%;
+	height: 96rpx;
+	line-height: 96rpx;
+	font-size: 32rpx;
+	font-weight: bold;
+	text-align: center;
+	color: #333;
+}
+.header .right {
+	height: 96rpx;
+	line-height: 96rpx;
+	font-size: 28rpx;
+	color: #999;
+	position: absolute;
+	bottom: 0;
+	right: 4%;
+	z-index: 9999;
+}
+.userinfoheaderright{
+	width: 48rpx;
+	height: 48rpx;
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAABUSURBVFiF7dGxDYAwDETRiAkYLfs3GcFs8NNECgIRURAo+K9ycSdZdkqSJEk6ATJQgADyF9ljMejKm9nlorvt5nW8/rRs104b7bx33vB4VpIk6a8qQcmIjwC2J8QAAAAASUVORK5CYII=) no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	bottom: 24rpx;
+	right: 4%;
+	z-index: 999;
+}
+.no-data{
+	width: 100%;
+	padding: 160rpx 0;
+}
+.no-data .icon{
+	width: 200rpx;
+	height: 200rpx;
+	display: block;
+	margin: 0 auto;
+}
+.no-data .icon image{
+	width: 200rpx;
+	height: 200rpx;
+}
+.no-data .tt{
+	width: 100%;
+	font-size: 28rpx;
+	text-align: center;
+	color: #999;
+}
+

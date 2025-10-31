@@ -1,0 +1,1 @@
+<view class="content"><block wx:if="{{$root.g0>0}}"><dynamic-items vue-id="6f97fc1c-1" list="{{list}}" bind:__l="__l"></dynamic-items></block><block wx:else><view class="no-data"><view class="icon"><image src="../../static/nolike.png" mode="aspectFill"></image></view><view class="tt">暂无喜欢</view></view></block></view>

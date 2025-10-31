@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "创作",
+  "usingComponents": {
+    "article-item": "/components/article-item/article-item"
+  }
+}

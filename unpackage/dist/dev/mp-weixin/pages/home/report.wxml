@@ -1,0 +1,1 @@
+<view class="content"><textarea class="vue-ref" name id cols="30" rows="10" placeholder="请输入你要举报的理由" maxlength="1000" data-ref="reasonTextarea"></textarea><view data-event-opts="{{[['tap',[['handleReport',['$event']]]]]}}" class="btn" bindtap="__e">立即举报</view></view>

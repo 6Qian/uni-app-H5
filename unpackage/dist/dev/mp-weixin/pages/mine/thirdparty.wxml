@@ -1,0 +1,1 @@
+<view class="content"><view class="list"><view data-event-opts="{{[['tap',[['bind',['$event']]]]]}}" class="lis" bindtap="__e"><view class="ts">微信绑定</view><view class="right"><view class="tt">{{info.is_bind?"已绑定":"未绑定"}}</view><view class="icon"></view></view></view></view></view>

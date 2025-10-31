@@ -1,0 +1,58 @@
+
+page{
+	background: #f5f5f5;
+	overflow: hidden;
+}
+.list{
+	width: 92%;
+	margin: 32rpx 4%;
+	border-radius: 16rpx;
+	background: #fff;
+}
+.list .lis{
+	width: 100%;
+	padding: 24rpx 24rpx;
+	box-sizing: border-box;
+	display: flex;
+	justify-content: space-between;
+	border-bottom: 2rpx #f5f5f5 solid;
+}
+.list .lis .ts{
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 28rpx;
+	color: #333;
+}
+.list .lis:last-child{
+	border: none;
+}
+.list .lis .right{
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+.list .lis .right .tt{
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 24rpx;
+	color: #999;
+}
+.list .lis .right .icon{
+	width: 14rpx;
+	height: 24rpx;
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAAWCAYAAAAb+hYkAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAEQSURBVDiNldTRbYMwFIXh/8YeICMwQkYoEiDx2A3CBu0ETSfoCGQLS4DkjpARGCEDGN2+QEUpMeQ8GeRPx0LXiHMusdbWIYSqLMueHTlYa2vgxRjjnXPJLhRCqFS1F5HEGOObpjltIQHw3h9DCB44AXdVTYuiuEXRs/AwLdI0vVtrU+AGHEXEN01zjqI5FJHrCOs1KMsXU7quq1X1DKCqVVEU19WmebIsq8ZGRKRu2/ZjE00QuIyPlwk+PN484+ZfHG16lM2mZUue559R1LbtF/A2B9Gm2CdfRTHwD63M3/sS/EHPDKwBGC+f2wMArHMuMcZ4IFHVHniNAQA7XvdEVfthGNI9/4lDCKECvvcCgB/D8a/4l4fCkgAAAABJRU5ErkJggg==) no-repeat;
+	background-size: 100% 100%;
+	margin-left: 8rpx;
+}
+.logutbtn{
+	width: 92%;
+	margin: 32rpx 4%;
+	height: 88rpx;
+	border-radius: 16rpx;
+	text-align: center;
+	line-height: 88rpx;
+	font-size: 28rpx;
+	background: #fff;
+	color: #EA282F;
+}
+

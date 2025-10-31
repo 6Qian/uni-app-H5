@@ -1,0 +1,91 @@
+
+page{
+	overflow: hidden;
+}
+.top{
+	width: 100%;
+	padding: 192rpx 4% 16rpx;
+	box-sizing: border-box;
+	background: #fff;
+}
+.top .ts{
+	width: 100%;
+	height: 64rpx;
+	line-height: 64rpx;
+	font-size: 40rpx;
+	font-weight: bold;
+	color: #333;
+}
+.pwdlogin{
+	width: 100%;
+	padding: 40rpx 4%;
+	box-sizing: border-box;
+}
+.pwdlogin .title{
+	width: 100%;
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 30rpx;
+	color: #111;
+	margin-bottom: 16rpx;
+	margin-top: 32rpx;
+}
+.pwdlogin .title:nth-child(1){
+	margin-top: 0;
+}
+.pwdlogin .input{
+	width: 100%;
+	height: 80rpx;
+	position: relative;
+}
+.pwdlogin input{
+	width: 100%;
+	height: 80rpx;
+	line-height: 80rpx;
+	border-bottom: 2rpx #f5f5f5 solid;
+	font-size: 28rpx;
+	color: #ccc;
+}
+.pwdlogin  .send{
+	height: 80rpx;
+	line-height: 80rpx;
+	font-size: 24rpx;
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	color: #9566FF;
+}
+.uni-input-placeholder{
+	font-size: 28rpx;
+	color: #ccc;
+}
+.pwdlogin .more{
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	height: 48rpx;
+	margin-top: 16rpx;
+}
+.pwdlogin .more .los{
+	height: 48rpx;
+	line-height: 48rpx;
+	font-size: 24rpx;
+	color: #9566FF;
+}
+.login{
+	width: 92%;
+	margin: 64rpx 4% 40rpx;
+	height: 88rpx;
+	border-radius: 16rpx;
+	line-height: 88rpx;
+	background: linear-gradient(90deg, #DA8FF7 0%, #9971F3 100%);
+	color: #fff;
+	text-align: center;
+	font-weight: bold;
+	font-size: 32rpx;
+}
+.header .return{
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAflJREFUaEPt2SFPw0AUB/D3ZBMkYoIPQJqgOhyCCRIm+A4gEHMIPgB8AILA4MAjEQjEBBOYW6uayeEmKhBkh+j6yCXdUhZasuu9a5u0ctl1/9+9u5fuitDwCxueH1pA1RVsK9BWoOQMVLKEXNfdchznDgAOEXE0n88HYRh+6VisA9LwL4h4sAycJMnVeDy+rj3gr/AqNBE9CiHOag3ICw8AcRzH+0EQBLUFFMy8Wvd9IcRIJ7waw74HOMOzA7jDswJshGcD2ArPArAZ3jigIPwnAJyU6TZ5XcpYFyro8zMi6gkhJrqtsmicEUBV4Y0soSrDlwZUHb4UIA3/jIiHa2uUdc2v7wftPdDtdm8B4KLK8KUq4HneAyKeZgFE9C6lPNL9c6LTpbQr4HneLgC8IeL2GmIkpezbQmgDVGiFQMQhAHSqQpQC1AFRGpBBvALAju1KGAGo0K7rdhzHGSKi2huri4hY94QxwD+IiZSyF4bhTKfTsD8LZX+goBIsCKMVWEJsIlgANpcTG8AWghVgA8EOyCCesueh6nMimiRJcuz7/odud7ICSBHqRPrXoW4aWj1+7wkhIh2ENUARgoguhRA3tQfkIRaLxcD3/ftGADKI1QuOKIrOp9Ppd2MAOkHzxljdAyaDL+/VAjhmdZN7thXYZLY4vtv4CvwAigFVQDfJk5UAAAAASUVORK5CYII=) no-repeat;
+	background-size: 100% 100% !important;
+}
+

@@ -82,11 +82,11 @@
 	}
 	.list .lis .tt{
 		width: 100%;
-		height: 40rpx;
+		/* height: 40rpx; */
 		line-height: 40rpx;
 		font-size: 24rpx;
 		color: #999;
-		overflow: hidden;
+		overflow: auto;
 		margin: 16rpx 0;
 	}
 	.list .lis .hr{

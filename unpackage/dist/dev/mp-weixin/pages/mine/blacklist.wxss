@@ -1,0 +1,69 @@
+
+page{
+	background: #f5f5f5;
+}
+.userlist{
+	width: 100%;
+	background: #fff;
+}
+.userlist .lis{
+	width: 100%;
+	padding: 32rpx 4%;
+	box-sizing: border-box;
+	border-bottom: 2rpx #f5f5f5 solid;
+	display: flex;
+	justify-content: flex-start;
+	position: relative;
+}
+.userlist .lis .avatar{
+	width: 84rpx;
+	height: 84rpx;
+	background: #ccc;
+	border-radius: 88rpx;
+	flex-shrink: 0;
+	margin-right: 24rpx;
+}
+.userlist .lis .text{
+	width: 100%;
+	height: 84rpx;
+}
+.userlist .lis .text .ts{
+	width: 100%;
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 30rpx;
+	font-weight: bold;
+	color: #333;
+}
+.userlist .lis .text .tt{
+	width: 100%;
+	height: 40rpx;
+	line-height: 40rpx;
+	font-size: 24rpx;
+	color: #999;
+	margin-top: 4rpx;
+}
+.userlist .lis .text .tt text{
+	margin-right: 16rpx;
+}
+.userlist .lis  .btns{
+	height: 56rpx;
+	line-height: 56rpx;
+	padding: 0 24rpx;
+	border-radius: 8rpx;
+	background: #eee;
+	color: #999;
+	
+	position: absolute;
+	top: 46rpx;
+	right: 4%;
+	font-size: 24rpx;
+}
+.userlist .lis  .btns.acs{
+	background: linear-gradient(90deg, #DA8FF7 0%, #9971F3 100%);
+	color: #fff;
+}
+.userlist .lis:last-child{
+	border: none;
+}
+

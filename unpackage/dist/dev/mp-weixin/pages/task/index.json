@@ -1,0 +1,7 @@
+{
+  "enablePullDownRefresh": true,
+  "navigationBarTitleText": "项目",
+  "usingComponents": {
+    "article-item": "/components/article-item/article-item"
+  }
+}

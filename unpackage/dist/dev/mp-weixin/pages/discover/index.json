@@ -1,0 +1,7 @@
+{
+  "enablePullDownRefresh": true,
+  "navigationBarTitleText": "发现",
+  "usingComponents": {
+    "dynamic-item": "/components/dynamic-item/dynamic-item"
+  }
+}

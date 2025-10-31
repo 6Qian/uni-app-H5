@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "用户主页",
+  "usingComponents": {
+    "dynamic-item": "/components/dynamic-item/dynamic-item",
+    "article-item": "/components/article-item/article-item"
+  }
+}
